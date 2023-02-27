@@ -22,7 +22,7 @@ sudo ln -s /<full-path>/sw-devenv-cli/swdev /usr/local/bin/swdev
 swdev
 ```
 
-### Configuration
+### Configuration (Optional)
 
 Create a `config.local.yaml` file to override default properties.
 
