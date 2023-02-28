@@ -32,3 +32,20 @@ Create a `config.local.yaml` file to override default properties.
 | base.remote | The Git remote to use for cloning new instances. | "git@github.com:shopware/platform.git" |
 | devenv.ports.start | Only use ports in this range for new instances. Use with `devenv.ports.end` | 8000 |
 | devenv.ports.end | Only use ports in this range for new instances. Use with `devenv.ports.start` | 10000 |
+
+### Changing the devenv config
+
+By default, this tool will copy the `devenv.template.nix` file into every project it creates (and replace placeholders with proper ports). 
+
+You should not directly change this file, since your changes will be lost after every update. However, you can create a `devenv.template.local.nix` file inside the `sw-devenv-cli` directory. This file always has priority over the default file and will be copied to project directories instead.
+
+Please refer to the official [devenv](https://devenv.sh/basics/) and nix documentation for further information regarding package options.
+
+During the copy process, the following placeholders are replaced in order to make each devenv config work in parallel. 
+
+| Placeholder Name | Description |
+| ------- | ----------- |
+| `__HOST_PORT__` | |
+| `__DATABASE_PORT__ `| |
+| `__ADMINER_PORT__` | |
+| `__REDIS_PORT__` | |
