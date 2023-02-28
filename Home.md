@@ -24,6 +24,8 @@ swdev
 
 ### Configuration (Optional)
 
+#### Changing swdev config
+
 Create a `config.local.yaml` file to override default properties.
 
 | Property | Description | Default |
@@ -33,7 +35,7 @@ Create a `config.local.yaml` file to override default properties.
 | devenv.ports.start | Only use ports in this range for new instances. Use with `devenv.ports.end` | 8000 |
 | devenv.ports.end | Only use ports in this range for new instances. Use with `devenv.ports.start` | 10000 |
 
-### Changing the devenv config
+#### Changing devenv config
 
 By default, this tool will copy the `devenv.template.nix` file into every project it creates (and replace placeholders with proper ports). 
 
