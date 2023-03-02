@@ -49,7 +49,10 @@ During the copy process, the following placeholders are replaced in order to mak
 
 | Placeholder Name | Description |
 | ------- | ----------- |
-| `__HOST_PORT__` | |
-| `__DATABASE_PORT__ `| |
-| `__ADMINER_PORT__` | |
+| `__APP_PROTOCOL__` | |
+| `__APP_URL__ `| |
+| `__APP_PORT__` | |
 | `__REDIS_PORT__` | |
+| `__DATABASE_PORT__` | |
+| `__ADMINER_PORT__` | |
+| `__INSTALLER_PORT__` | |
