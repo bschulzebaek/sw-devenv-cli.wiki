@@ -37,7 +37,7 @@ Create a `config.local.yaml` file to override default properties.
 
 #### Changing devenv config
 
-By default, this tool will copy the `devenv.template.nix` file into every project it creates (and replace placeholders with proper ports). 
+By default, this tool will copy the `devenv.template.nix` file into every project it creates and replace the placeholders mentioned below. 
 
 You should not directly change this file, since your changes will be lost after every update. Instead, you can create a copy named `devenv.template.local.nix` inside the `sw-devenv-cli` directory. 
 * This file always has priority over the default file and will be copied to project directories instead
