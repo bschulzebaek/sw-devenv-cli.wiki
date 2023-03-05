@@ -31,7 +31,7 @@ Create a `config.local.yaml` file to override default properties. Changing the c
 | ------- | ----------- | -------- |
 | base.directory | Shopware instances are stored here. | "$HOME/swdev-projects/" |
 | base.remote | The Git remote to use for cloning new instances. | "git@github.com:shopware/platform.git" |
-| devenv.useVhost | Create v-hosts based on project name. Uses `localhost:port` if disabled. | 1 |
+| devenv.useVhost | 1 = \<project-name>.dev.localhost<br>0 = `localhost:port`. <br><br> Use `swdev info <name>` to see the host of a specific project. | 1 |
 | devenv.useSsl | Enable SSL for Shopware. | 0 |
 | devenv.ports.start | Only use ports in this range for new instances. Use with `devenv.ports.end` | 8000 |
 | devenv.ports.end | Only use ports in this range for new instances. Use with `devenv.ports.start` | 10000 |
