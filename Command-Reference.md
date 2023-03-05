@@ -2,7 +2,7 @@ All listed commands are a subcommand to `swdev`, so they are called like `swdev 
 
 | Command | Description | Arguments | |
 | ------- | --------- | ----------- |-- |
-| create \<name> | foo bar | --branch | Clone a specific Shopware branch. |
+| create \<name> | Create a new shopware platform clone and add pre-configured devenv config files to it. | --branch | Clone a specific Shopware branch. |
 | create-config \<name> | Create a new devenv.local.nix config file.<br>This is useful, if you manually cloned Shopware or want to reset the config.<br>This command will assign new ports for to setup. | -y | Confirm overriding config. |
 | delete \<name> | Completely remove the project directory and all local git branches. | | |
 | help | List all available commands. |-||
