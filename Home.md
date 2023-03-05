@@ -7,7 +7,6 @@ Welcome to the sw-devenv-cli wiki!
 * [Git](https://git-scm.com/)
 * [Nix, devenv](https://devenv.sh/getting-started/)
 * [Optional: Cachix](https://devenv.sh/getting-started/) (Speed up installations)
-* [Optional: direnv](https://developer.shopware.com/docs/guides/installation/devenv#direnv) (If accessing projects manually, skip running `devenv shell`)
 
 ### Installation
 
@@ -26,12 +25,14 @@ swdev
 
 #### Changing swdev config
 
-Create a `config.local.yaml` file to override default properties.
+Create a `config.local.yaml` file to override default properties. Changing the config requires restarting your projects.
 
 | Property | Description | Default |
 | ------- | ----------- | -------- |
 | base.directory | Shopware instances are stored here. | "$HOME/swdev-projects/" |
 | base.remote | The Git remote to use for cloning new instances. | "git@github.com:shopware/platform.git" |
+| devenv.useVhost | Create v-hosts based on project name. Uses `localhost:port` if disabled. | 1 |
+| devenv.useSsl | Enable SSL for Shopware. | 0 |
 | devenv.ports.start | Only use ports in this range for new instances. Use with `devenv.ports.end` | 8000 |
 | devenv.ports.end | Only use ports in this range for new instances. Use with `devenv.ports.start` | 10000 |
 
@@ -50,8 +51,7 @@ During the copy process, the following placeholders are replaced in order to mak
 | Placeholder Name | Description |
 | ------- | ----------- |
 | `__APP_PROTOCOL__` | |
-| `__APP_URL__ `| |
-| `__APP_PORT__` | |
+| `__APP_URL__ `| Url or `localhost:port`, depending on your config.yaml |
 | `__REDIS_PORT__` | |
 | `__DATABASE_PORT__` | |
 | `__ADMINER_PORT__` | |
