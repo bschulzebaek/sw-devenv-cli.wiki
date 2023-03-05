@@ -12,5 +12,4 @@ All listed commands are a subcommand to `swdev`, so they are called like `swdev 
 | self-update | Runs `git fetch && git pull` in the swdev directory. |-||
 | shell \<name> | Open the devenv shell for the specified instance. Requires `swdev start` to be run first and in parallel.<br>Calls `devenv shell` internally. |||
 | start \<name> | Start the devenv process for the specified instance.<br>Calls `devenv up` internally. | --quiet, -q | **WIP**: Run `devenv up` in the background. |
-| stop \<name> | Stops the devenv process of the specified instance.
-You can also hit `CTRL+C` in the terminal if the `swdev start` process is not hidden. |||
+| stop \<name> | Stops the devenv process of the specified instance. You can also hit `CTRL+C` in the terminal if the `swdev start` process is not hidden. |||
